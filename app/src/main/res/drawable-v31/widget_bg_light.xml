@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+：桌面会按 @android:dimen/system_app_widget_background_radius 裁切组件，
+     这里用同一个圆角，否则自绘的 20dp 会被 28dp 的裁切框切出「圆角里套圆角」。 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FFFFFFFF" />
+    <corners android:radius="@android:dimen/system_app_widget_background_radius" />
+    <stroke
+        android:width="1dp"
+        android:color="#0F000000" />
+</shape>

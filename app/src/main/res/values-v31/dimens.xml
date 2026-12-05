@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ 的组件内容内边距：跟系统内圆角走（Pixel 上 16dp），
+         23–30 没有这个资源，WidgetRender 只在 SDK>=31 时读取。 -->
+    <dimen name="widget_root_inset">@android:dimen/system_app_widget_inner_radius</dimen>
+</resources>

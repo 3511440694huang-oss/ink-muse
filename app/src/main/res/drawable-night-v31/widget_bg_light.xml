@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 深色 + Android 12+ 的首帧兜底：night 限定符优先级高于 version，
+     所以 v31 的浅色/深色背景要在 drawable-night-v31 里再声明一次，否则夜间仍用 20dp 圆角。 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FF292A2D" />
+    <corners android:radius="@android:dimen/system_app_widget_background_radius" />
+    <stroke
+        android:width="1dp"
+        android:color="#1AFFFFFF" />
+</shape>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="muse_page_bg">#FFFFFFFF</color>
+    <color name="muse_page_bg_dark">#FF1F1F1F</color>
+    <color name="muse_accent">#FF0B57D0</color>
+
+    <!-- 小组件首帧兜底色（运行时由 WidgetTheme 注入真实色） -->
+    <color name="widget_text_primary">#FF1F1F1F</color>
+    <color name="widget_text_secondary">#FF444746</color>
+    <color name="widget_accent">#FF0B57D0</color>
+</resources>

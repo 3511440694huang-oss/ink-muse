@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  API 23–25 没有 adaptive-icon，这里是「蓝底圆角方 + 主体」合成矢量。
+  几何与 drawable/ic_launcher_foreground.xml 完全一致（同一套 pathData、同一个 +2/+1 纸居中补偿、
+  同一个 evenOdd 星形缺口；1.18× 定稿：纸 40×54 r4.7、缺口 R9.9、白星 R7.6）：
+  笔记纸 bbox 中心 = 画布中心 (54,54)，灵感星是从纸右上角挖出来的。
+  只多垫一层 108×108、圆角 14dp 的 #0B57D0 底（v26 之前老机型不做蒙版，自己收圆角）。
+
+  ⚠ fillType 是 API 24+ 属性：API 23 上缺口退化成实心纸（白星叠加不可见），与 foreground 同一降级。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 圆角方底：14dp 圆角 -->
+    <path
+        android:fillColor="#0B57D0"
+        android:pathData="M14,0L94,0A14,14 0 0 1 108,14L108,94A14,14 0 0 1 94,108L14,108A14,14 0 0 1 0,94L0,14A14,14 0 0 1 14,0Z" />
+    <!-- 主体：与 foreground 同一套坐标 + 纸居中补偿 -->
+    <group
+        android:translateX="2"
+        android:translateY="1">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M36.7,26L67.3,26A4.7,4.7 0 0 1 72,30.7L72,75.3A4.7,4.7 0 0 1 67.3,80L36.7,80A4.7,4.7 0 0 1 32,75.3L32,30.7A4.7,4.7 0 0 1 36.7,26Z M59.8,28.2c1.11375,5.6925 4.2075,8.78625 9.9,9.9c-5.6925,1.11375 -8.78625,4.2075 -9.9,9.9c-1.11375,-5.6925 -4.2075,-8.78625 -9.9,-9.9c5.6925,-1.11375 8.78625,-4.2075 9.9,-9.9z" />
+        <path
+            android:fillColor="#A8C7FA"
+            android:pathData="M39.1,42.4h16.5v3.5h-16.5z" />
+        <path
+            android:fillColor="#A8C7FA"
+            android:pathData="M39.1,50.6h24.8v3.5h-24.8z" />
+        <path
+            android:fillColor="#A8C7FA"
+            android:pathData="M39.1,58.9h14.2v3.5h-14.2z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M59.8,30.5c0.855,4.37 3.23,6.745 7.6,7.6c-4.37,0.855 -6.745,3.23 -7.6,7.6c-0.855,-4.37 -3.23,-6.745 -7.6,-7.6c4.37,-0.855 6.745,-3.23 7.6,-7.6z" />
+    </group>
+</vector>

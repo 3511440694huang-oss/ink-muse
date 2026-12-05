@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">墨语</string>
+    <string name="widget_todo_name">墨语待办</string>
+    <string name="widget_todo_desc">勾选、快速添加，不用打开 App</string>
+    <string name="widget_note_name">墨语笔记</string>
+    <string name="widget_note_desc">最近的笔记，点开就能写</string>
+</resources>
