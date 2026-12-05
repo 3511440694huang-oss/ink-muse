@@ -1,0 +1,18 @@
+# Gradle / AGP
+build/
+.gradle/
+.kotlin/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名密钥不随代码分发（release 用仓库内 debug.keystore，换机自行生成）
+keystore/
+
+# 构建日志与临时产物
+*.log
+*.hprof
+tools/*-preview.png.bak
